@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dito natin pwedeng i-define ang custom glass blur kung gusto mo */
+}
+
+@layer base {
+  body {
+    background-color: #030712;
+    color: #f1f5f9; /* Ito ang slate-100 */
+    min-height: 100vh;
+    /* Mesh Gradient */
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(30, 58, 138, 0.3) 0, transparent 50%), 
+      radial-gradient(at 100% 100%, rgba(88, 28, 135, 0.3) 0, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
